@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" />
+    </marker>
+    <style>
+      .title { font-size: 24px; font-weight: 600; }
+      .lab   { font-size: 16px; }
+      .mini  { font-size: 14px; }
+      .box   { fill: white; stroke: black; stroke-width: 2; rx: 10; ry: 10; }
+      .arrow { stroke: black; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .dash  { fill: none; stroke: black; stroke-width: 2; stroke-dasharray: 6 6; }
+    </style>
+  </defs>
+
+  <text x="700" y="40" text-anchor="middle" class="title">Cohort construction pipeline (winsor → clip → stats → filters → CSV)</text>
+
+  <rect x="80" y="100" width="1240" height="80" class="box"/>
+  <text x="700" y="130" text-anchor="middle" class="lab">Compustat annual panel (A)</text>
+  <text x="700" y="152" text-anchor="middle" class="mini">columns: conm, conm_label, time, sale, ebitda, oibdp, sic, ...</text>
+
+  <rect x="80" y="220" width="360" height="110" class="box"/>
+  <text x="260" y="250" text-anchor="middle" class="lab">Group by company</text>
+  <text x="260" y="274" text-anchor="middle" class="mini">A.groupby("conm_label")</text>
+  <line x1="440" y1="275" x2="500" y2="275" class="arrow"/>
+
+  <rect x="500" y="220" width="380" height="110" class="box"/>
+  <text x="690" y="248" text-anchor="middle" class="lab">compute_margin(kind, winsor, bound)</text>
+  <text x="690" y="270" text-anchor="middle" class="mini">kind ∈ {ebitda_margin, oibdp_margin, roaa, ...}</text>
+  <text x="690" y="292" text-anchor="middle" class="mini">winsor=(p_lo,p_hi), hard_clip=[−B,+B]</text>
+  <line x1="880" y1="275" x2="940" y2="275" class="arrow"/>
+
+  <rect x="940" y="220" width="380" height="110" class="box"/>
+  <text x="1130" y="252" text-anchor="middle" class="lab">y ← winsorize → hard-clip</text>
+  <text x="1130" y="274" text-anchor="middle" class="mini">safe_div avoids divide-by-zero</text>
+  <text x="1130" y="296" text-anchor="middle" class="mini">retain stats: winsor_lo/hi, clip_lo/hi</text>
+
+  <rect x="80" y="370" width="1240" height="110" class="box"/>
+  <text x="700" y="400" text-anchor="middle" class="lab">Compute per-company stats</text>
+  <text x="700" y="424" text-anchor="middle" class="mini">n_years = |valid years| ; val_std = std of last v points ; clip_frac = share at ±B</text>
+  <text x="700" y="446" text-anchor="middle" class="mini">parameters: --min-years, --val-years=v, --min-val-std, --max-clip-frac</text>
+
+  <rect x="80" y="520" width="1240" height="160" class="box"/>
+  <text x="700" y="550" text-anchor="middle" class="lab">Filters</text>
+  <text x="290" y="580" class="mini">Exclude names: ETF/FUND/TRUST/ETN/ETP/ADR/SPAC...</text>
+  <text x="290" y="603" class="mini">SIC include: --include-sic 6000–6999 (finance)</text>
+  <text x="290" y="626" class="mini">SIC exclude: --exclude-sic 6000–6999 (non-finance)</text>
+
+  <text x="1000" y="580" class="mini">Keep if:</text>
+  <text x="1000" y="603" class="mini">n_years ≥ min_years</text>
+  <text x="1000" y="626" class="mini">val_std ≥ min_val_std</text>
+  <text x="1000" y="649" class="mini">clip_frac ≤ max_clip_frac</text>
+
+  <rect x="80" y="720" width="480" height="110" class="box"/>
+  <text x="320" y="752" text-anchor="middle" class="lab">Sort by n_years ↓, val_std ↓</text>
+  <text x="320" y="776" text-anchor="middle" class="mini">deterministic ordering</text>
+  <line x1="560" y1="775" x2="620" y2="775" class="arrow"/>
+
+  <rect x="620" y="720" width="700" height="110" class="box"/>
+  <text x="970" y="750" text-anchor="middle" class="lab">Write cohort CSV</text>
+  <text x="970" y="774" text-anchor="middle" class="mini">data/cohort_*.csv + console counts kept/dropped</text>
+
+  <rect x="100" y="860" width="1200" height="80" class="dash"/>
+  <text x="110" y="884" class="mini">
+    CLI: build_cohort_clean.py --target {ebitda_margin|roaa|...} --min-years M --val-years v --winsor p_lo,p_hi --bound B
+    --max-clip-frac C --min-val-std S --include-sic a-b --exclude-sic a-b
+  </text>
+</svg>

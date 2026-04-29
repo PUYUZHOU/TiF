@@ -1,0 +1,24 @@
+# configs/base.yaml — project-wide config
+project_root: /media/data/ZHOU_PUYU/Trans/TiF
+
+data:
+  annual_csv:    /media/data/ZHOU_PUYU/Trans/TiF/data/Annual.csv
+  quarterly_csv: /media/data/ZHOU_PUYU/Trans/TiF/data/Quarterly.csv
+  monthly_csv:   /media/data/ZHOU_PUYU/Trans/TiF/data/Monthly.csv
+  # Pickles will be written/read here
+  annual_pkl:    /media/data/ZHOU_PUYU/Trans/TiF/data/annual_df.pkl
+  quarterly_pkl: /media/data/ZHOU_PUYU/Trans/TiF/data/quarterly_df.pkl
+  monthly_pkl:   /media/data/ZHOU_PUYU/Trans/TiF/data/monthly_df.pkl
+
+run:
+  seed: 42
+  gpu: 3
+  epochs: 50
+  lr: 0.001
+  companies: [0, 1, 7]
+  time_weight: 2.0
+
+paths:
+  experiments_dir: /media/data/ZHOU_PUYU/Trans/TiF/experiments
+  results_dir:     /media/data/ZHOU_PUYU/Trans/TiF/results
+  reports_dir:     /media/data/ZHOU_PUYU/Trans/TiF/reports
