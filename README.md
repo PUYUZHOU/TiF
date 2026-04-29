@@ -67,10 +67,6 @@ This produces a compact representation that captures both low-frequency structur
 
 Each encoded branch is passed through a compact 1D-CNN encoder. The branch embeddings are then combined using a learnable softmax gate, allowing the model to adaptively weight annual, quarterly, and monthly information.
 
-<p align="center">
-  <img src="assets/rolling_origin_protocol.svg" width="720">
-</p>
-
 The evaluation follows a rolling-origin expanding-window protocol: at each origin, models train on historical data, validate on the most recent validation window, and forecast the next annual target.
 
 ---
