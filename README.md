@@ -38,7 +38,7 @@ The raw financial data used in the paper are from WRDS/Compustat under instituti
 
 ## News
 
-- **[2026]** TiF has been accepted. The official citation will be updated after publication.
+- **[April 22, 2026]** 👻TiF has been accepted👻. The official citation will be updated after publication.
 - **[2026]** Public release prepared for GitHub, including core scripts, reproducibility utilities, selected results, and figure assets.
 
 ---
