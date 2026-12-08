@@ -1,0 +1,362 @@
+[
+  {
+    "FY": 2009,
+    "end": "2009-12-31",
+    "values": {
+      "consolidated_net_income": "-253.3",
+      "interest_expense": "84.5",
+      "income_tax_expense": "-43.8",
+      "depreciation_amortization": "134.7",
+      "revenue": "1521.6"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-10-000006",
+        "accepted_UTC": "2010-02-22T21:50:09.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223110000006/form10-k.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2010-02-22T21:50:09.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2010,
+    "end": "2010-12-31",
+    "values": {
+      "consolidated_net_income": "114.5",
+      "interest_expense": "89.0",
+      "income_tax_expense": "4.3",
+      "depreciation_amortization": "131.6",
+      "revenue": "2283.0"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-11-000019",
+        "accepted_UTC": "2011-02-09T21:57:07.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223111000019/axl201010k.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2011-02-09T21:57:07.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2011,
+    "end": "2011-12-31",
+    "values": {
+      "consolidated_net_income": "137.1",
+      "interest_expense": "83.9",
+      "income_tax_expense": "1.0",
+      "depreciation_amortization": "139.4",
+      "revenue": "2585"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-12-000017",
+        "accepted_UTC": "2012-02-09T01:59:31.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223112000017/axl201110kwnrs.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2012-02-09T01:59:31.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2012,
+    "end": "2012-12-31",
+    "values": {
+      "consolidated_net_income": "366.7",
+      "interest_expense": "101.6",
+      "income_tax_expense": "-335.2",
+      "depreciation_amortization": "152.2",
+      "revenue": "2930.9"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-13-000011",
+        "accepted_UTC": "2013-02-08T22:19:21.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223113000011/axl201210k.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2013-02-08T22:19:21.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2013,
+    "end": "2013-12-31",
+    "values": {
+      "consolidated_net_income": "94.5",
+      "interest_expense": "115.9",
+      "income_tax_expense": "-8.2",
+      "depreciation_amortization": "177.0",
+      "revenue": "3207.3"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-14-000011",
+        "accepted_UTC": "2014-02-07T21:58:19.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223114000011/axl201310k.htm"
+      },
+      {
+        "form": "8-K EX-99.1",
+        "accession": "0001062231-14-000008",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223114000008/axl-q4_2013xex991.htm",
+        "accepted_UTC": "2014-02-07T14:01:22.000Z"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2014-02-07T21:58:19.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2014,
+    "end": "2014-12-31",
+    "values": {
+      "consolidated_net_income": "143.0",
+      "interest_expense": "99.9",
+      "income_tax_expense": "33.7",
+      "depreciation_amortization": "199.9",
+      "revenue": "3696"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-15-000023",
+        "accepted_UTC": "2015-02-23T14:47:59.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223115000023/axl201410k.htm"
+      },
+      {
+        "form": "8-K EX-99.1",
+        "accession": "0001062231-15-000021",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223115000021/axl-q4_2014xex991.htm",
+        "accepted_UTC": "2015-02-23T13:02:20.000Z"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2015-02-23T14:47:59.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2015,
+    "end": "2015-12-31",
+    "values": {
+      "consolidated_net_income": "235.6",
+      "interest_expense": "99.2",
+      "income_tax_expense": "37.1",
+      "depreciation_amortization": "198.4",
+      "revenue": "3903.1"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-16-000091",
+        "accepted_UTC": "2016-02-12T21:09:37.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223116000091/axl201510k.htm"
+      },
+      {
+        "form": "8-K EX-99.1",
+        "accession": "0001062231-16-000087",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223116000087/axl-q4_2015xex991.htm",
+        "accepted_UTC": "2016-02-12T13:02:11.000Z"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2016-02-12T21:09:37.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2016,
+    "end": "2016-12-31",
+    "values": {
+      "consolidated_net_income": "240.7",
+      "interest_expense": "93.4",
+      "income_tax_expense": "58.3",
+      "depreciation_amortization": "201.8",
+      "revenue": "3948"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-17-000014",
+        "accepted_UTC": "2017-02-10T21:01:31.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223117000014/axl201610k.htm"
+      },
+      {
+        "form": "8-K EX-99.1",
+        "accession": "0001062231-17-000010",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223117000010/axl-q4_2016xex991.htm",
+        "accepted_UTC": "2017-02-10T13:05:43.000Z"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2017-02-10T21:01:31.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2017,
+    "end": "2017-12-31",
+    "values": {
+      "consolidated_net_income": "337.5",
+      "interest_expense": "195.6",
+      "income_tax_expense": "2.5",
+      "depreciation_amortization": "428.5",
+      "revenue": "6266"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-18-000013",
+        "accepted_UTC": "2018-02-16T21:15:39.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223118000013/axl201710k.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2018-02-16T21:15:39.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2018,
+    "end": "2018-12-31",
+    "values": {
+      "consolidated_net_income": "-56.8",
+      "interest_expense": "216.3",
+      "income_tax_expense": "-57.1",
+      "depreciation_amortization": "528.8",
+      "revenue": "7270.4"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-19-000013",
+        "accepted_UTC": "2019-02-15T19:51:03.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223119000013/axl201810-k.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2019-02-15T19:51:03.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2019,
+    "end": "2019-12-31",
+    "values": {
+      "consolidated_net_income": "-484.1",
+      "interest_expense": "217.3",
+      "income_tax_expense": "-48.9",
+      "depreciation_amortization": "536.9",
+      "revenue": "6530.9"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-20-000009",
+        "accepted_UTC": "2020-02-14T17:09:49.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223120000009/axl201910-k.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2020-02-14T17:09:49.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2020,
+    "end": "2020-12-31",
+    "values": {
+      "consolidated_net_income": "-561.1",
+      "interest_expense": "212.3",
+      "income_tax_expense": "-49.2",
+      "depreciation_amortization": "521.9",
+      "revenue": "4710.8"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-21-000013",
+        "accepted_UTC": "2021-02-12T17:56:12.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223121000013/axl-20201231.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2021-02-12T17:56:12.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2021,
+    "end": "2021-12-31",
+    "values": {
+      "consolidated_net_income": "5.9",
+      "interest_expense": "195.2",
+      "income_tax_expense": "-4.7",
+      "depreciation_amortization": "544.3",
+      "revenue": "5156.6"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-22-000008",
+        "accepted_UTC": "2022-02-11T17:44:50.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223122000008/axl-20211231.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2022-02-11T17:44:50.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2022,
+    "end": "2022-12-31",
+    "values": {
+      "consolidated_net_income": "64.3",
+      "interest_expense": "174.5",
+      "income_tax_expense": "2.0",
+      "depreciation_amortization": "492.1",
+      "revenue": "5802.4"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-23-000016",
+        "accepted_UTC": "2023-02-17T17:01:24.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223123000016/axl-20221231.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2023-02-17T17:01:24.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2023,
+    "end": "2023-12-31",
+    "values": {
+      "consolidated_net_income": "-33.6",
+      "interest_expense": "201.7",
+      "income_tax_expense": "9.1",
+      "depreciation_amortization": "487.2",
+      "revenue": "6079.5"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-24-000007",
+        "accepted_UTC": "2024-02-16T16:32:29.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223124000007/axl-20231231.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2024-02-16T16:32:29.000Z",
+    "currency_unit": "USD millions"
+  },
+  {
+    "FY": 2024,
+    "end": "2024-12-31",
+    "values": {
+      "consolidated_net_income": "35.0",
+      "interest_expense": "186.0",
+      "income_tax_expense": "27.8",
+      "depreciation_amortization": "469.7",
+      "revenue": "6124.9"
+    },
+    "source": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-25-000008",
+        "accepted_UTC": "2025-02-14T18:09:47.000Z",
+        "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223125000008/axl-20241231.htm"
+      }
+    ],
+    "EDGAR_known_by_UTC": "2025-02-14T18:09:47.000Z",
+    "currency_unit": "USD millions"
+  }
+]

@@ -1,0 +1,1524 @@
+[
+  {
+    "quarter": "2008Q3",
+    "start": "2008-07-01",
+    "end": "2008-09-30",
+    "net_sales_USD": 528100000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2008-11-10T21:28:28.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-08-000033",
+        "acceptance_UTC": "2008-11-10T21:28:28.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223108000033/form10-q.htm",
+        "start": "2008-07-01",
+        "end": "2008-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 528100000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2008Q4",
+    "start": "2008-10-01",
+    "end": "2008-12-31",
+    "net_sales_USD": 503000000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2009-03-13T01:56:21.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-09-000009",
+        "acceptance_UTC": "2009-03-13T01:56:21.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223109000009/form10-k.htm",
+        "start": "2008-01-01",
+        "end": "2008-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 2109200000,
+        "regime": "pre-ASC606"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-08-000033",
+        "acceptance_UTC": "2008-11-10T21:28:28.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223108000033/form10-q.htm",
+        "start": "2008-01-01",
+        "end": "2008-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 1606200000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2009Q1",
+    "start": "2009-01-01",
+    "end": "2009-03-31",
+    "net_sales_USD": 402400000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2009-05-01T22:08:37.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-09-000016",
+        "acceptance_UTC": "2009-05-01T22:08:37.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223109000016/form10-q.htm",
+        "start": "2009-01-01",
+        "end": "2009-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 402400000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2009Q2",
+    "start": "2009-04-01",
+    "end": "2009-06-30",
+    "net_sales_USD": 245600000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2009-08-05T23:25:24.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-09-000022",
+        "acceptance_UTC": "2009-08-05T23:25:24.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223109000022/form10-q.htm",
+        "start": "2009-04-01",
+        "end": "2009-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 245600000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2009Q3",
+    "start": "2009-07-01",
+    "end": "2009-09-30",
+    "net_sales_USD": 409600000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2009-10-30T21:17:49.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-09-000029",
+        "acceptance_UTC": "2009-10-30T21:17:49.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223109000029/form10-q.htm",
+        "start": "2009-07-01",
+        "end": "2009-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 409600000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2009Q4",
+    "start": "2009-10-01",
+    "end": "2009-12-31",
+    "net_sales_USD": 464000000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2010-02-22T21:50:09.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-10-000006",
+        "acceptance_UTC": "2010-02-22T21:50:09.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223110000006/form10-k.htm",
+        "start": "2009-01-01",
+        "end": "2009-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 1521600000,
+        "regime": "pre-ASC606"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-09-000029",
+        "acceptance_UTC": "2009-10-30T21:17:49.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223109000029/form10-q.htm",
+        "start": "2009-01-01",
+        "end": "2009-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 1057600000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2010Q1",
+    "start": "2010-01-01",
+    "end": "2010-03-31",
+    "net_sales_USD": 521900000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2010-04-30T19:45:04.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-10-000017",
+        "acceptance_UTC": "2010-04-30T19:45:04.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223110000017/form10-q.htm",
+        "start": "2010-01-01",
+        "end": "2010-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 521900000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2010Q2",
+    "start": "2010-04-01",
+    "end": "2010-06-30",
+    "net_sales_USD": 559600000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2010-07-30T19:35:12.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-10-000022",
+        "acceptance_UTC": "2010-07-30T19:35:12.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223110000022/form10-q.htm",
+        "start": "2010-04-01",
+        "end": "2010-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 559600000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2010Q3",
+    "start": "2010-07-01",
+    "end": "2010-09-30",
+    "net_sales_USD": 618200000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2010-10-29T20:14:51.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-10-000033",
+        "acceptance_UTC": "2010-10-29T20:14:51.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223110000033/axlq3201010q.htm",
+        "start": "2010-07-01",
+        "end": "2010-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 618200000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2010Q4",
+    "start": "2010-10-01",
+    "end": "2010-12-31",
+    "net_sales_USD": 583300000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2011-02-09T21:57:07.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-11-000019",
+        "acceptance_UTC": "2011-02-09T21:57:07.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223111000019/axl201010k.htm",
+        "start": "2010-01-01",
+        "end": "2010-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 2283000000,
+        "regime": "pre-ASC606"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-10-000033",
+        "acceptance_UTC": "2010-10-29T20:14:51.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223110000033/axlq3201010q.htm",
+        "start": "2010-01-01",
+        "end": "2010-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 1699700000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2011Q1",
+    "start": "2011-01-01",
+    "end": "2011-03-31",
+    "net_sales_USD": 645600000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2011-04-29T19:28:53.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-11-000035",
+        "acceptance_UTC": "2011-04-29T19:28:53.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223111000035/axlq1201110q.htm",
+        "start": "2011-01-01",
+        "end": "2011-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 645600000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2011Q2",
+    "start": "2011-04-01",
+    "end": "2011-06-30",
+    "net_sales_USD": 686200000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2011-07-29T19:47:28.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-11-000056",
+        "acceptance_UTC": "2011-07-29T19:47:28.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223111000056/axl-q22011x10q.htm",
+        "start": "2011-04-01",
+        "end": "2011-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 686200000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2011Q3",
+    "start": "2011-07-01",
+    "end": "2011-09-30",
+    "net_sales_USD": 647600000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2011-10-28T16:19:17.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-11-000065",
+        "acceptance_UTC": "2011-10-28T16:19:17.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223111000065/axl-q32011x10q.htm",
+        "start": "2011-07-01",
+        "end": "2011-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 647600000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2011Q4",
+    "start": "2011-10-01",
+    "end": "2011-12-31",
+    "net_sales_USD": 605600000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2012-02-09T01:59:31.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-12-000017",
+        "acceptance_UTC": "2012-02-09T01:59:31.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223112000017/axl201110kwnrs.htm",
+        "start": "2011-01-01",
+        "end": "2011-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 2585000000,
+        "regime": "pre-ASC606"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-11-000065",
+        "acceptance_UTC": "2011-10-28T16:19:17.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223111000065/axl-q32011x10q.htm",
+        "start": "2011-01-01",
+        "end": "2011-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 1979400000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2012Q1",
+    "start": "2012-01-01",
+    "end": "2012-03-31",
+    "net_sales_USD": 751500000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2012-04-27T20:19:36.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-12-000029",
+        "acceptance_UTC": "2012-04-27T20:19:36.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223112000029/axl-q12012x10q.htm",
+        "start": "2012-01-01",
+        "end": "2012-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 751500000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2012Q2",
+    "start": "2012-04-01",
+    "end": "2012-06-30",
+    "net_sales_USD": 739800000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2012-07-27T21:07:51.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-12-000039",
+        "acceptance_UTC": "2012-07-27T21:07:51.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223112000039/axl-q22012x10q.htm",
+        "start": "2012-04-01",
+        "end": "2012-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 739800000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2012Q3",
+    "start": "2012-07-01",
+    "end": "2012-09-30",
+    "net_sales_USD": 702900000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2012-10-26T21:01:55.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-12-000049",
+        "acceptance_UTC": "2012-10-26T21:01:55.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223112000049/axl-q32012x10q.htm",
+        "start": "2012-07-01",
+        "end": "2012-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 702900000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2012Q4",
+    "start": "2012-10-01",
+    "end": "2012-12-31",
+    "net_sales_USD": 736700000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2013-02-08T22:19:21.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-13-000011",
+        "acceptance_UTC": "2013-02-08T22:19:21.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223113000011/axl201210k.htm",
+        "start": "2012-01-01",
+        "end": "2012-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 2930900000,
+        "regime": "pre-ASC606"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-12-000049",
+        "acceptance_UTC": "2012-10-26T21:01:55.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223112000049/axl-q32012x10q.htm",
+        "start": "2012-01-01",
+        "end": "2012-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 2194200000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2013Q1",
+    "start": "2013-01-01",
+    "end": "2013-03-31",
+    "net_sales_USD": 755600000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2013-05-03T21:02:54.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-13-000027",
+        "acceptance_UTC": "2013-05-03T21:02:54.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223113000027/axl-q12013x10q.htm",
+        "start": "2013-01-01",
+        "end": "2013-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 755600000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2013Q2",
+    "start": "2013-04-01",
+    "end": "2013-06-30",
+    "net_sales_USD": 799600000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2013-08-02T20:26:40.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-13-000039",
+        "acceptance_UTC": "2013-08-02T20:26:40.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223113000039/axl-q22013x10q.htm",
+        "start": "2013-04-01",
+        "end": "2013-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 799600000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2013Q3",
+    "start": "2013-07-01",
+    "end": "2013-09-30",
+    "net_sales_USD": 820800000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2013-11-01T20:12:15.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-13-000049",
+        "acceptance_UTC": "2013-11-01T20:12:15.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223113000049/axl-q32013x10q.htm",
+        "start": "2013-07-01",
+        "end": "2013-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 820800000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2013Q4",
+    "start": "2013-10-01",
+    "end": "2013-12-31",
+    "net_sales_USD": 831300000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2014-02-07T21:58:19.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-14-000011",
+        "acceptance_UTC": "2014-02-07T21:58:19.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223114000011/axl201310k.htm",
+        "start": "2013-01-01",
+        "end": "2013-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 3207300000,
+        "regime": "pre-ASC606"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-13-000049",
+        "acceptance_UTC": "2013-11-01T20:12:15.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223113000049/axl-q32013x10q.htm",
+        "start": "2013-01-01",
+        "end": "2013-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 2376000000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2014Q1",
+    "start": "2014-01-01",
+    "end": "2014-03-31",
+    "net_sales_USD": 858800000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2014-05-02T20:04:43.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-14-000029",
+        "acceptance_UTC": "2014-05-02T20:04:43.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223114000029/axl-q12014x10q.htm",
+        "start": "2014-01-01",
+        "end": "2014-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 858800000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2014Q2",
+    "start": "2014-04-01",
+    "end": "2014-06-30",
+    "net_sales_USD": 946900000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2014-08-01T19:37:25.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-14-000042",
+        "acceptance_UTC": "2014-08-01T19:37:25.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223114000042/axl-q22014x10q.htm",
+        "start": "2014-04-01",
+        "end": "2014-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 946900000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2014Q3",
+    "start": "2014-07-01",
+    "end": "2014-09-30",
+    "net_sales_USD": 950800000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2014-10-31T20:00:06.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-14-000056",
+        "acceptance_UTC": "2014-10-31T20:00:06.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223114000056/axl-q32014x10q.htm",
+        "start": "2014-07-01",
+        "end": "2014-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 950800000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2014Q4",
+    "start": "2014-10-01",
+    "end": "2014-12-31",
+    "net_sales_USD": 939500000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2015-02-23T14:47:59.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-15-000023",
+        "acceptance_UTC": "2015-02-23T14:47:59.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223115000023/axl201410k.htm",
+        "start": "2014-01-01",
+        "end": "2014-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 3696000000,
+        "regime": "pre-ASC606"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-14-000056",
+        "acceptance_UTC": "2014-10-31T20:00:06.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223114000056/axl-q32014x10q.htm",
+        "start": "2014-01-01",
+        "end": "2014-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 2756500000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2015Q1",
+    "start": "2015-01-01",
+    "end": "2015-03-31",
+    "net_sales_USD": 969100000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2015-05-01T19:54:45.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-15-000042",
+        "acceptance_UTC": "2015-05-01T19:54:45.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223115000042/axl-q12015x10q.htm",
+        "start": "2015-01-01",
+        "end": "2015-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 969100000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2015Q2",
+    "start": "2015-04-01",
+    "end": "2015-06-30",
+    "net_sales_USD": 1004000000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2015-07-31T20:45:22.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-15-000058",
+        "acceptance_UTC": "2015-07-31T20:45:22.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223115000058/axl-q22015x10q.htm",
+        "start": "2015-04-01",
+        "end": "2015-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1004000000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2015Q3",
+    "start": "2015-07-01",
+    "end": "2015-09-30",
+    "net_sales_USD": 971600000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2015-10-30T20:36:16.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-15-000072",
+        "acceptance_UTC": "2015-10-30T20:36:16.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223115000072/axl-q32015x10q.htm",
+        "start": "2015-07-01",
+        "end": "2015-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 971600000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2015Q4",
+    "start": "2015-10-01",
+    "end": "2015-12-31",
+    "net_sales_USD": 958400000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2016-02-12T21:09:37.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-16-000091",
+        "acceptance_UTC": "2016-02-12T21:09:37.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223116000091/axl201510k.htm",
+        "start": "2015-01-01",
+        "end": "2015-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 3903100000,
+        "regime": "pre-ASC606"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-15-000072",
+        "acceptance_UTC": "2015-10-30T20:36:16.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223115000072/axl-q32015x10q.htm",
+        "start": "2015-01-01",
+        "end": "2015-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 2944700000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2016Q1",
+    "start": "2016-01-01",
+    "end": "2016-03-31",
+    "net_sales_USD": 969200000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2016-05-06T19:59:21.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-16-000107",
+        "acceptance_UTC": "2016-05-06T19:59:21.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223116000107/axl-q12016x10q.htm",
+        "start": "2016-01-01",
+        "end": "2016-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 969200000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2016Q2",
+    "start": "2016-04-01",
+    "end": "2016-06-30",
+    "net_sales_USD": 1025400000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2016-07-29T20:08:50.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-16-000121",
+        "acceptance_UTC": "2016-07-29T20:08:50.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223116000121/axl-q22016x10q.htm",
+        "start": "2016-04-01",
+        "end": "2016-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1025400000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2016Q3",
+    "start": "2016-07-01",
+    "end": "2016-09-30",
+    "net_sales_USD": 1006900000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2016-11-03T20:00:23.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-16-000140",
+        "acceptance_UTC": "2016-11-03T20:00:23.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223116000140/axl-q32016x10q.htm",
+        "start": "2016-07-01",
+        "end": "2016-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1006900000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2016Q4",
+    "start": "2016-10-01",
+    "end": "2016-12-31",
+    "net_sales_USD": 946500000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2017-02-10T21:01:31.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-17-000014",
+        "acceptance_UTC": "2017-02-10T21:01:31.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223117000014/axl201610k.htm",
+        "start": "2016-01-01",
+        "end": "2016-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 3948000000,
+        "regime": "pre-ASC606"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-16-000140",
+        "acceptance_UTC": "2016-11-03T20:00:23.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223116000140/axl-q32016x10q.htm",
+        "start": "2016-01-01",
+        "end": "2016-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 3001500000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2017Q1",
+    "start": "2017-01-01",
+    "end": "2017-03-31",
+    "net_sales_USD": 1049900000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2017-05-05T20:04:43.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-17-000037",
+        "acceptance_UTC": "2017-05-05T20:04:43.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223117000037/axl-q12017x10q.htm",
+        "start": "2017-01-01",
+        "end": "2017-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1049900000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2017Q2",
+    "start": "2017-04-01",
+    "end": "2017-06-30",
+    "net_sales_USD": 1757800000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2017-07-28T19:57:38.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-17-000047",
+        "acceptance_UTC": "2017-07-28T19:57:38.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223117000047/axl-q22017x10q.htm",
+        "start": "2017-04-01",
+        "end": "2017-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1757800000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2017Q3",
+    "start": "2017-07-01",
+    "end": "2017-09-30",
+    "net_sales_USD": 1724400000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2017-11-03T20:33:32.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-17-000060",
+        "acceptance_UTC": "2017-11-03T20:33:32.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223117000060/axl-q32017x10q.htm",
+        "start": "2017-07-01",
+        "end": "2017-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1724400000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2017Q4",
+    "start": "2017-10-01",
+    "end": "2017-12-31",
+    "net_sales_USD": 1733900000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2018-02-16T21:15:39.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-18-000013",
+        "acceptance_UTC": "2018-02-16T21:15:39.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223118000013/axl201710k.htm",
+        "start": "2017-01-01",
+        "end": "2017-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 6266000000,
+        "regime": "pre-ASC606"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-17-000060",
+        "acceptance_UTC": "2017-11-03T20:33:32.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223117000060/axl-q32017x10q.htm",
+        "start": "2017-01-01",
+        "end": "2017-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 4532100000,
+        "regime": "pre-ASC606"
+      }
+    ]
+  },
+  {
+    "quarter": "2018Q1",
+    "start": "2018-01-01",
+    "end": "2018-03-31",
+    "net_sales_USD": 1858400000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2018-05-04T18:13:46.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-18-000025",
+        "acceptance_UTC": "2018-05-04T18:13:46.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223118000025/axl-q12018x10q.htm",
+        "start": "2018-01-01",
+        "end": "2018-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1858400000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2018Q2",
+    "start": "2018-04-01",
+    "end": "2018-06-30",
+    "net_sales_USD": 1900900000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2018-08-03T16:39:42.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-18-000039",
+        "acceptance_UTC": "2018-08-03T16:39:42.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223118000039/axl-q22018x10q.htm",
+        "start": "2018-04-01",
+        "end": "2018-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1900900000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2018Q3",
+    "start": "2018-07-01",
+    "end": "2018-09-30",
+    "net_sales_USD": 1817000000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2018-11-02T17:44:57.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-18-000046",
+        "acceptance_UTC": "2018-11-02T17:44:57.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223118000046/axl-q32018x10q.htm",
+        "start": "2018-07-01",
+        "end": "2018-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1817000000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2018Q4",
+    "start": "2018-10-01",
+    "end": "2018-12-31",
+    "net_sales_USD": 1694100000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2019-02-15T19:51:03.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-19-000013",
+        "acceptance_UTC": "2019-02-15T19:51:03.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223119000013/axl201810-k.htm",
+        "start": "2018-01-01",
+        "end": "2018-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 7270400000,
+        "regime": "ASC606, adopted 2018-01-01"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-18-000046",
+        "acceptance_UTC": "2018-11-02T17:44:57.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223118000046/axl-q32018x10q.htm",
+        "start": "2018-01-01",
+        "end": "2018-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 5576300000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2019Q1",
+    "start": "2019-01-01",
+    "end": "2019-03-31",
+    "net_sales_USD": 1719200000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2019-05-03T17:56:14.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-19-000036",
+        "acceptance_UTC": "2019-05-03T17:56:14.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223119000036/axl-q12019x10q.htm",
+        "start": "2019-01-01",
+        "end": "2019-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1719200000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2019Q2",
+    "start": "2019-04-01",
+    "end": "2019-06-30",
+    "net_sales_USD": 1704300000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2019-08-02T17:07:44.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-19-000055",
+        "acceptance_UTC": "2019-08-02T17:07:44.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223119000055/axl-q22019x10q.htm",
+        "start": "2019-04-01",
+        "end": "2019-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1704300000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2019Q3",
+    "start": "2019-07-01",
+    "end": "2019-09-30",
+    "net_sales_USD": 1677400000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2019-11-01T18:08:41.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-19-000066",
+        "acceptance_UTC": "2019-11-01T18:08:41.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223119000066/axl-q32019x10q.htm",
+        "start": "2019-07-01",
+        "end": "2019-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1677400000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2019Q4",
+    "start": "2019-10-01",
+    "end": "2019-12-31",
+    "net_sales_USD": 1430000000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2020-02-14T17:09:49.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-20-000009",
+        "acceptance_UTC": "2020-02-14T17:09:49.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223120000009/axl201910-k.htm",
+        "start": "2019-01-01",
+        "end": "2019-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 6530900000,
+        "regime": "ASC606, adopted 2018-01-01"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-19-000066",
+        "acceptance_UTC": "2019-11-01T18:08:41.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223119000066/axl-q32019x10q.htm",
+        "start": "2019-01-01",
+        "end": "2019-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 5100900000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2020Q1",
+    "start": "2020-01-01",
+    "end": "2020-03-31",
+    "net_sales_USD": 1343500000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2020-05-08T17:12:36.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-20-000038",
+        "acceptance_UTC": "2020-05-08T17:12:36.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223120000038/axl-20200331.htm",
+        "start": "2020-01-01",
+        "end": "2020-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1343500000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2020Q2",
+    "start": "2020-04-01",
+    "end": "2020-06-30",
+    "net_sales_USD": 515300000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2020-07-31T17:20:28.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-20-000059",
+        "acceptance_UTC": "2020-07-31T17:20:28.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223120000059/axl-20200630.htm",
+        "start": "2020-04-01",
+        "end": "2020-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 515300000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2020Q3",
+    "start": "2020-07-01",
+    "end": "2020-09-30",
+    "net_sales_USD": 1414100000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2020-10-30T16:32:26.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-20-000074",
+        "acceptance_UTC": "2020-10-30T16:32:26.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223120000074/axl-20200930.htm",
+        "start": "2020-07-01",
+        "end": "2020-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1414100000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2020Q4",
+    "start": "2020-10-01",
+    "end": "2020-12-31",
+    "net_sales_USD": 1437900000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2021-02-12T17:56:12.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-21-000013",
+        "acceptance_UTC": "2021-02-12T17:56:12.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223121000013/axl-20201231.htm",
+        "start": "2020-01-01",
+        "end": "2020-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 4710800000,
+        "regime": "ASC606, adopted 2018-01-01"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-20-000074",
+        "acceptance_UTC": "2020-10-30T16:32:26.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223120000074/axl-20200930.htm",
+        "start": "2020-01-01",
+        "end": "2020-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 3272900000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2021Q1",
+    "start": "2021-01-01",
+    "end": "2021-03-31",
+    "net_sales_USD": 1425100000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2021-05-07T16:57:52.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-21-000027",
+        "acceptance_UTC": "2021-05-07T16:57:52.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223121000027/axl-20210331.htm",
+        "start": "2021-01-01",
+        "end": "2021-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1425100000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2021Q2",
+    "start": "2021-04-01",
+    "end": "2021-06-30",
+    "net_sales_USD": 1283300000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2021-07-30T16:13:51.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-21-000037",
+        "acceptance_UTC": "2021-07-30T16:13:51.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223121000037/axl-20210630.htm",
+        "start": "2021-04-01",
+        "end": "2021-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1283300000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2021Q3",
+    "start": "2021-07-01",
+    "end": "2021-09-30",
+    "net_sales_USD": 1213100000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2021-11-05T16:52:38.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-21-000043",
+        "acceptance_UTC": "2021-11-05T16:52:38.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223121000043/axl-20210930.htm",
+        "start": "2021-07-01",
+        "end": "2021-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1213100000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2021Q4",
+    "start": "2021-10-01",
+    "end": "2021-12-31",
+    "net_sales_USD": 1235100000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2022-02-11T17:44:50.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-22-000008",
+        "acceptance_UTC": "2022-02-11T17:44:50.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223122000008/axl-20211231.htm",
+        "start": "2021-01-01",
+        "end": "2021-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 5156600000,
+        "regime": "ASC606, adopted 2018-01-01"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-21-000043",
+        "acceptance_UTC": "2021-11-05T16:52:38.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223121000043/axl-20210930.htm",
+        "start": "2021-01-01",
+        "end": "2021-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 3921500000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2022Q1",
+    "start": "2022-01-01",
+    "end": "2022-03-31",
+    "net_sales_USD": 1436200000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2022-05-06T16:59:51.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-22-000026",
+        "acceptance_UTC": "2022-05-06T16:59:51.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223122000026/axl-20220331.htm",
+        "start": "2022-01-01",
+        "end": "2022-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1436200000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2022Q2",
+    "start": "2022-04-01",
+    "end": "2022-06-30",
+    "net_sales_USD": 1438300000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2022-08-05T16:49:21.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-22-000037",
+        "acceptance_UTC": "2022-08-05T16:49:21.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223122000037/axl-20220630.htm",
+        "start": "2022-04-01",
+        "end": "2022-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1438300000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2022Q3",
+    "start": "2022-07-01",
+    "end": "2022-09-30",
+    "net_sales_USD": 1535200000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2022-11-04T17:05:51.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-22-000044",
+        "acceptance_UTC": "2022-11-04T17:05:51.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223122000044/axl-20220930.htm",
+        "start": "2022-07-01",
+        "end": "2022-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1535200000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2022Q4",
+    "start": "2022-10-01",
+    "end": "2022-12-31",
+    "net_sales_USD": 1392700000,
+    "method": "original FY less original nine months",
+    "most_recent_acceptance_UTC": "2023-02-17T17:01:24.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-K",
+        "accession": "0001062231-23-000016",
+        "acceptance_UTC": "2023-02-17T17:01:24.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223123000016/axl-20221231.htm",
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "months": 12,
+        "currency": "USD",
+        "USD": 5802400000,
+        "regime": "ASC606, adopted 2018-01-01"
+      },
+      {
+        "form": "10-Q",
+        "accession": "0001062231-22-000044",
+        "acceptance_UTC": "2022-11-04T17:05:51.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223122000044/axl-20220930.htm",
+        "start": "2022-01-01",
+        "end": "2022-09-30",
+        "months": 9,
+        "currency": "USD",
+        "USD": 4409700000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2023Q1",
+    "start": "2023-01-01",
+    "end": "2023-03-31",
+    "net_sales_USD": 1493900000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2023-05-05T16:56:46.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-23-000043",
+        "acceptance_UTC": "2023-05-05T16:56:46.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223123000043/axl-20230331.htm",
+        "start": "2023-01-01",
+        "end": "2023-03-31",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1493900000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2023Q2",
+    "start": "2023-04-01",
+    "end": "2023-06-30",
+    "net_sales_USD": 1570700000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2023-08-04T16:24:38.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-23-000055",
+        "acceptance_UTC": "2023-08-04T16:24:38.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223123000055/axl-20230630.htm",
+        "start": "2023-04-01",
+        "end": "2023-06-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1570700000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  },
+  {
+    "quarter": "2023Q3",
+    "start": "2023-07-01",
+    "end": "2023-09-30",
+    "net_sales_USD": 1551900000,
+    "method": "original standalone three months",
+    "most_recent_acceptance_UTC": "2023-11-03T16:36:21.000Z",
+    "public_filing_components": [
+      {
+        "form": "10-Q",
+        "accession": "0001062231-23-000064",
+        "acceptance_UTC": "2023-11-03T16:36:21.000Z",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223123000064/axl-20230930.htm",
+        "start": "2023-07-01",
+        "end": "2023-09-30",
+        "months": 3,
+        "currency": "USD",
+        "USD": 1551900000,
+        "regime": "ASC606, adopted 2018-01-01"
+      }
+    ]
+  }
+]
